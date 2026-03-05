@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #a1887f;
+
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.conteiner {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.header {
+  border: 1px solid lightblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F2EDDC;
+}
+
+.head-line {
+  text-align: center;
+  font-size: 60px;
+  font-weight: bold;
+  min-width: 90%;
+}
+
+.img_logo {
+  min-width: 10%;
+}
+
+.list{
+  height: 50px;
+  width: 100%;
+  background-color: #D9D2B0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+}
+
+.nav-link {
+  color: black;
+  text-decoration: none;
+}
+
+.list_item {
+}
+
+
+
+.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  padding: 20px;
+  align-items: center;
+}
+
+.paragraf {
+  min-width: 200px;
+  max-width: 50%;
+}
+
+.iii {
+  font-size: 50px;
+  align-self: center;
+}
+
+.pic {
+  height: 400px;
+}
+
+.p{
+  height: 50px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ background-color: #593A28;
+ color: white;
+}
+
+.main{
+  background-color: #BFBC8A;
+}
+
+.headline{
+  display: flex;
+  justify-content: space-between;
+}
+
+.paragraf-vet{
+  text-align: left;
+  font-size: 20px;
+  padding: 30px;
+}
+
+.paragraf{
+   text-align: left;
+  font-size: 20px;
+  padding: 30px;
+}
+
+.paragraf-vet2{
+  text-align: left;
+  font-size: 18px;
+  padding: 30px;
+}
+
+.paragraf2{
+  text-align: left;
+  font-size: 18px;
+  padding: 30px;
+}
+
+.time{
+   text-align: center;
+   margin-top: 40px;
+   font-size: 30px;
+   background-color: #A98262;
+  
+}
+
+.time2{
+   color: #ffb4a2;
+}
+
+.vet{
+ font-size: 40px;
+ padding: 20px;
+}
+
+.erov2{
+  font-size: 56px;
+}
+
+.medic{
+  font-size: 20px;
+  padding: 20px;
+}
+
+.need{
+  font-size: 20px;
+  padding: 20px;
+}
+
+.ho-is{
+  font-size: 20px;
+  padding: 20px;
+}
+
+.active{
+  color: #A98262;
+  background: #ffb4a2;
+
+}
